@@ -153,8 +153,12 @@ For automated email-to-task pipelines (like an n8n workflow listening for incomi
 
 ## 🔄 n8n Automation Guide
 
-If setting up n8n for email task extraction:
-1.  **Trigger:** Use an **IMAP Email** or **Gmail** trigger node in n8n to fetch incoming emails.
-2.  **AI Extraction:** Pass the email subject and body through an LLM node (like OpenAI GPT-4 or Anthropic Claude) instructing it to format the email tasks into JSON schema with `name`, `description`, and `deadline`.
-3.  **HTTP Request Node:** Send a `POST` request to `http://localhost:3001/api/tasks` with the JSON output payload.
-4.  The task will automatically populate in real-time onto your **AI Task Manager Dashboard** labeled with the `From Email` badge.
+To extract tasks from emails using n8n, follow these steps:
+
+**Email Trigger:** Set up a Gmail or IMAP Email trigger node in n8n to ingest incoming emails.
+
+**AI Task Processing:** Send the email's subject and body to an LLM node (such as OpenAI GPT-4 or Anthropic Claude) with a prompt to structure tasks into JSON format containing name, description, and deadline.
+
+**API Dispatch:** Use an HTTP Request node to POST the generated JSON data to http://localhost:3001/api/tasks.
+
+**Dashboard Integration:** Extracted tasks will instantly appear on your AI Task Manager Dashboard, tagged with a From Email badge.
