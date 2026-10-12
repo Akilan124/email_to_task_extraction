@@ -1,7 +1,7 @@
 # email_to_task_extraction
 # AI Task Manager (Email-to-Task Extraction)
 
-AI Task Manager is a high-performance web platform designed to streamline task management by aggregating manual entries with AI-extracted email tasks. The app features secure SMS/WhatsApp OTP authentication via Twilio and integrates seamlessly with workflow automation tools like n8n through a built-in Express webhook API.
+Streamline your productivity with AI Task Manager, a high-performance platform that unifies manual tasks and AI-parsed emails into a single dashboard. Secured by Twilio's SMS/WhatsApp verification, the app features a robust Express webhook API for seamless integration with automation tools like n8n.
 
 ---
 
